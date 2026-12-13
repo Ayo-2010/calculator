@@ -2,6 +2,14 @@
 
 A calculator that handles everyday arithmetic.
 
+## Screenshots
+
+### Homepage
+![Homepage](./assets/screenshots/homepage.png)
+
+### Mobile view
+![Mobile view](./assets/screenshots/mobile.png)
+
 ## Features
 
 - Chained operations, decimals, sign toggle and percent
